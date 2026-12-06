@@ -4,7 +4,7 @@ import numpy as np
 
 def main():
     # Example usage of the estimate_nhpp function
-    test_version_data = {
+    train_version_data = {
         "Version 1": (
             [0, 10, 20, 30, 40],
             [0, 5, 12, 18, 22]
@@ -43,7 +43,7 @@ def main():
         (1e-8, None),  # a3
         (1e-8, None)   # b
     ]
-    result = estimate_nhpp(test_version_data, mean_value_function, initial_params, bounds)
+    result = estimate_nhpp(train_version_data, mean_value_function, initial_params, bounds)
 
     print("Estimated parameters:", result)
     estimated_llf = result["fun"]
