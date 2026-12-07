@@ -40,6 +40,10 @@ def joint_log_likelihood(
          ...
          shared parameters]
     """
+    n_versions = len(version_data)
+
+    a_values = params[:n_versions]
+    b = params[n_versions]
 
     versions = list(version_data.keys())
     n_params = len(version_parameter_names)
@@ -185,6 +189,9 @@ def estimate_nhpp(
         method="L-BFGS-B",
         bounds=bounds
     )
+
+    if not result.success:
+        print("Optimization failed:", result.message)
 
     result["parameters"] = result.x
     result["log_likelihood"] = -result.fun
