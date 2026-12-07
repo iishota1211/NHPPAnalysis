@@ -326,6 +326,35 @@ def evaluate_nhpp(
 
         for future_version, future_data in future_version_data.items():
 
+            if not version_parameter_names:
+                model_params = dict(shared_params)
+
+                observed, predicted = _forecast_transferred_parameters(
+                    future_data,
+                    mean_value_function,
+                    model_params,
+                )
+
+                version_metrics = {
+                    "parameter_source": None,
+                    "PMSE": calculate_pmse(observed, predicted),
+                }
+
+                if normal_support_length is not None:
+                    p1, p2 = calculate_pmse_periods(
+                        observed,
+                        predicted,
+                        normal_support_length,
+                    )
+                    version_metrics.update({"PMSE1": p1, "PMSE2": p2})
+                    pmse1_observed.extend(observed[:normal_support_length])
+                    pmse1_predicted.extend(predicted[:normal_support_length])
+
+                metrics["PMSE"][future_version] = version_metrics
+                all_observed.extend(observed)
+                all_predicted.extend(predicted)
+                continue
+
             # Determine which trained version supplies the parameters.
             if future_version in future_parameter_sources:
                 parameter_source = future_parameter_sources[future_version]
