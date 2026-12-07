@@ -1,0 +1,886 @@
+{
+    "metadata": {
+        "date": "2026-12-07T12:10:22.247228",
+        "training_versions": 5,
+        "testing_versions": 1,
+        "total_models": 21
+    },
+    "results": {
+        "type1": {
+            "gamma": {
+                "kind": "type1",
+                "model": "gamma",
+                "optimization": {
+                    "success": false
+                },
+                "error": "No valid initial parameter combination was found. Check the model implementation and parameter bounds."
+            },
+            "pareto": {
+                "kind": "type1",
+                "model": "pareto",
+                "description": "Pareto / Lomax",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        9234.08112285816,
+                        10368.43654591073,
+                        10351.124716728995,
+                        12541.113023790345,
+                        11233.031901295724,
+                        0.01733102253032929,
+                        10.0
+                    ],
+                    "log_likelihood": -7327.694064713391
+                },
+                "estimation": {
+                    "parameters": [
+                        151603.44734863186,
+                        105842.22733911492,
+                        93319.78306995908,
+                        90896.89092598498,
+                        69175.72403663924,
+                        37.820960368125135,
+                        3469028.83122809
+                    ],
+                    "joint_log_likelihood": -3009.197900759766
+                },
+                "evaluation": {
+                    "AIC": 6032.395801519532,
+                    "log_likelihood": -3009.197900759766,
+                    "n_parameters": 7,
+                    "MSE": {
+                        "version_30": 2517.9302659670716,
+                        "version_31": 10765.855877297316,
+                        "version_32": 46163.073651233215,
+                        "version_33": 86666.40942188242,
+                        "version_34": 78117.58240098994
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": "version_34",
+                            "PMSE": 194219.86992378,
+                            "PMSE1": 473415.96723685076,
+                            "PMSE2": 194219.86992378
+                        },
+                        "overall": {
+                            "PMSE": 194219.86992378,
+                            "PMSE1": 473415.96723685076,
+                            "PMSE2": 194219.86992378
+                        }
+                    }
+                },
+                "error": null
+            },
+            "tnorm": {
+                "kind": "type1",
+                "model": "tnorm",
+                "optimization": {
+                    "success": false
+                },
+                "error": "No valid initial parameter combination was found. Check the model implementation and parameter bounds."
+            },
+            "tlogist": {
+                "kind": "type1",
+                "model": "tlogist",
+                "optimization": {
+                    "success": false
+                },
+                "error": "No valid initial parameter combination was found. Check the model implementation and parameter bounds."
+            },
+            "txvmax": {
+                "kind": "type1",
+                "model": "txvmax",
+                "optimization": {
+                    "success": false
+                },
+                "error": "No valid initial parameter combination was found. Check the model implementation and parameter bounds."
+            },
+            "txvmin": {
+                "kind": "type1",
+                "model": "txvmin",
+                "optimization": {
+                    "success": false
+                },
+                "error": "No valid initial parameter combination was found. Check the model implementation and parameter bounds."
+            },
+            "lnorm": {
+                "kind": "type1",
+                "model": "lnorm",
+                "description": "Log-normal",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        705.726723326297,
+                        860.8266932282079,
+                        908.3822067763044,
+                        1148.3828767258194,
+                        1063.4173368227835,
+                        0.01733102253032929,
+                        2.0
+                    ],
+                    "log_likelihood": -15537.941514034204
+                },
+                "estimation": {
+                    "parameters": [
+                        705.7272280475748,
+                        860.8271918865364,
+                        908.3827019454819,
+                        1148.3833677225587,
+                        1063.4178257239155,
+                        2.283849772189164,
+                        0.621612903981452
+                    ],
+                    "joint_log_likelihood": -7974.659943945997
+                },
+                "evaluation": {
+                    "AIC": 15963.319887891994,
+                    "log_likelihood": -7974.659943945997,
+                    "n_parameters": 7,
+                    "MSE": {
+                        "version_30": 55118.33474259613,
+                        "version_31": 82039.15085378314,
+                        "version_32": 72001.68773905051,
+                        "version_33": 148012.71315879925,
+                        "version_34": 117450.79127988072
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": "version_34",
+                            "PMSE": 81169.41182101509,
+                            "PMSE1": 88136.99999551922,
+                            "PMSE2": 81169.41182101509
+                        },
+                        "overall": {
+                            "PMSE": 81169.41182101509,
+                            "PMSE1": 88136.99999551922,
+                            "PMSE2": 81169.41182101509
+                        }
+                    }
+                },
+                "error": null
+            },
+            "llogist": {
+                "kind": "type1",
+                "model": "llogist",
+                "description": "Log-logistic",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        747.0930730476928,
+                        904.7817516855746,
+                        949.869835004227,
+                        1195.8956991315065,
+                        1103.7408606301165,
+                        0.01733102253032929,
+                        5.0
+                    ],
+                    "log_likelihood": -13499.94604768707
+                },
+                "estimation": {
+                    "parameters": [
+                        747.096117778001,
+                        904.7847732059543,
+                        949.8728357554605,
+                        1195.8986882895347,
+                        1103.743827459512,
+                        9.788054509428965,
+                        2.043710591652203
+                    ],
+                    "joint_log_likelihood": -8314.88965509901
+                },
+                "evaluation": {
+                    "AIC": 16643.77931019802,
+                    "log_likelihood": -8314.88965509901,
+                    "n_parameters": 7,
+                    "MSE": {
+                        "version_30": 72561.43725328297,
+                        "version_31": 112043.82492307693,
+                        "version_32": 101047.38854397833,
+                        "version_33": 199680.049417083,
+                        "version_34": 160634.31718478646
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": "version_34",
+                            "PMSE": 110289.20160930276,
+                            "PMSE1": 43855.38109418814,
+                            "PMSE2": 110289.20160930276
+                        },
+                        "overall": {
+                            "PMSE": 110289.20160930276,
+                            "PMSE1": 43855.38109418814,
+                            "PMSE2": 110289.20160930276
+                        }
+                    }
+                },
+                "error": null
+            },
+            "lxvmax": {
+                "kind": "type1",
+                "model": "lxvmax",
+                "description": "Log-extreme-value maximum",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        776.435103484651,
+                        935.5885410820656,
+                        979.0340749809492,
+                        1229.6561424873194,
+                        1132.8299085686428,
+                        0.01733102253032929,
+                        5.0
+                    ],
+                    "log_likelihood": -12541.225611231432
+                },
+                "estimation": {
+                    "parameters": [
+                        776.4389757000997,
+                        935.5923277737472,
+                        979.0377902542442,
+                        1229.659807570953,
+                        1132.833516992017,
+                        7.268585323223443,
+                        2.8629017428457098
+                    ],
+                    "joint_log_likelihood": -6390.420262540761
+                },
+                "evaluation": {
+                    "AIC": 12794.840525081521,
+                    "log_likelihood": -6390.420262540761,
+                    "n_parameters": 7,
+                    "MSE": {
+                        "version_30": 54314.080949781535,
+                        "version_31": 73450.62867338059,
+                        "version_32": 60024.558204623616,
+                        "version_33": 121653.97184856745,
+                        "version_34": 93303.9094090678
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": "version_34",
+                            "PMSE": 65328.52803026601,
+                            "PMSE1": 123821.42190852924,
+                            "PMSE2": 65328.52803026601
+                        },
+                        "overall": {
+                            "PMSE": 65328.52803026601,
+                            "PMSE1": 123821.42190852924,
+                            "PMSE2": 65328.52803026601
+                        }
+                    }
+                },
+                "error": null
+            },
+            "lxvmin": {
+                "kind": "type1",
+                "model": "lxvmin",
+                "description": "Log-extreme-value minimum",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        684.1383623545362,
+                        831.9511524195868,
+                        875.7895742582112,
+                        1104.906338852273,
+                        1021.3954815955337,
+                        0.0001733102253032929,
+                        10.0
+                    ],
+                    "log_likelihood": -14527.122368821125
+                },
+                "estimation": {
+                    "parameters": [
+                        684.1391543244854,
+                        831.9519301344216,
+                        875.790334530984,
+                        1104.907128204123,
+                        1021.3962069841825,
+                        -7.876474989407807,
+                        7.577296634241149
+                    ],
+                    "joint_log_likelihood": -11327.65369159348
+                },
+                "evaluation": {
+                    "AIC": 22669.30738318696,
+                    "log_likelihood": -11327.65369159348,
+                    "n_parameters": 7,
+                    "MSE": {
+                        "version_30": 25351.650772355584,
+                        "version_31": 49202.93286227839,
+                        "version_32": 58615.46944582949,
+                        "version_33": 109801.12747733966,
+                        "version_34": 87409.4158034779
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": "version_34",
+                            "PMSE": 94646.3312216904,
+                            "PMSE1": 352211.3019332329,
+                            "PMSE2": 94646.3312216904
+                        },
+                        "overall": {
+                            "PMSE": 94646.3312216904,
+                            "PMSE1": 352211.3019332329,
+                            "PMSE2": 94646.3312216904
+                        }
+                    }
+                },
+                "error": null
+            }
+        },
+        "type2": {
+            "exp": {
+                "kind": "type2",
+                "model": "exp",
+                "description": "Exponential / homogeneous Poisson process",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        1.0
+                    ],
+                    "log_likelihood": -3073.2974546909572
+                },
+                "estimation": {
+                    "parameters": [
+                        1.016289968195418
+                    ],
+                    "joint_log_likelihood": -3072.795182573271
+                },
+                "evaluation": {
+                    "AIC": 6147.590365146542,
+                    "log_likelihood": -3072.795182573271,
+                    "n_parameters": 1,
+                    "MSE": {
+                        "version_30": 10763.92113574944,
+                        "version_31": 10447.35129709327,
+                        "version_32": 46500.27196192382,
+                        "version_33": 95186.0497576879,
+                        "version_34": 230515.14188411328
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 519150.2123507641,
+                            "PMSE1": 868508.251013116,
+                            "PMSE2": 519150.2123507641
+                        },
+                        "overall": {
+                            "PMSE": 519150.2123507641,
+                            "PMSE1": 868508.251013116,
+                            "PMSE2": 519150.2123507641
+                        }
+                    }
+                },
+                "error": null
+            },
+            "gamma": {
+                "kind": "type2",
+                "model": "gamma",
+                "description": "Gamma",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        0.5
+                    ],
+                    "log_likelihood": -3875.9229805271334
+                },
+                "estimation": {
+                    "parameters": [
+                        0.01733102253032929,
+                        0.5
+                    ],
+                    "joint_log_likelihood": -3875.9229805271334
+                },
+                "evaluation": {
+                    "AIC": 7755.845961054267,
+                    "log_likelihood": -3875.9229805271334,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 46542.06623386871,
+                        "version_31": 59502.36280144053,
+                        "version_32": 35957.709055514366,
+                        "version_33": 88304.81449474228,
+                        "version_34": 50196.287329518476
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 58888.51638412103,
+                            "PMSE1": 219557.27435600077,
+                            "PMSE2": 58888.51638412103
+                        },
+                        "overall": {
+                            "PMSE": 58888.51638412103,
+                            "PMSE1": 219557.27435600077,
+                            "PMSE2": 58888.51638412103
+                        }
+                    }
+                },
+                "error": null
+            },
+            "pareto": {
+                "kind": "type2",
+                "model": "pareto",
+                "description": "Pareto / Musa-Okumoto",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        0.25
+                    ],
+                    "log_likelihood": -39033.505705814605
+                },
+                "estimation": {
+                    "parameters": [
+                        294758.89738577773,
+                        287399.9155962068
+                    ],
+                    "joint_log_likelihood": -3075.170025489293
+                },
+                "evaluation": {
+                    "AIC": 6154.340050978586,
+                    "log_likelihood": -3075.170025489293,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 10353.486843283477,
+                        "version_31": 10306.259834261178,
+                        "version_32": 48096.56239467046,
+                        "version_33": 97760.38094067265,
+                        "version_34": 236818.14321918797
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 530660.4134514981,
+                            "PMSE1": 881688.9361780029,
+                            "PMSE2": 530660.4134514981
+                        },
+                        "overall": {
+                            "PMSE": 530660.4134514981,
+                            "PMSE1": 881688.9361780029,
+                            "PMSE2": 530660.4134514981
+                        }
+                    }
+                },
+                "error": null
+            },
+            "tnorm": {
+                "kind": "type2",
+                "model": "tnorm",
+                "description": "Truncated normal",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        10.0
+                    ],
+                    "log_likelihood": -9203.87353452783
+                },
+                "estimation": {
+                    "parameters": [
+                        -47.90551492866263,
+                        21.62651295101066
+                    ],
+                    "joint_log_likelihood": -2365.735603661421
+                },
+                "evaluation": {
+                    "AIC": 4735.471207322842,
+                    "log_likelihood": -2365.735603661421,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 56244.76642353023,
+                        "version_31": 41892.00483095248,
+                        "version_32": 5812.704245383525,
+                        "version_33": 44810.897597673604,
+                        "version_34": 315290.40704561915
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 1125201.2194167443,
+                            "PMSE1": 991482.3245456703,
+                            "PMSE2": 1125201.2194167443
+                        },
+                        "overall": {
+                            "PMSE": 1125201.2194167443,
+                            "PMSE1": 991482.3245456703,
+                            "PMSE2": 1125201.2194167443
+                        }
+                    }
+                },
+                "error": null
+            },
+            "tlogist": {
+                "kind": "type2",
+                "model": "tlogist",
+                "description": "Truncated logistic",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        1.0
+                    ],
+                    "log_likelihood": -3070.143298741217
+                },
+                "estimation": {
+                    "parameters": [
+                        27.325392430175185,
+                        0.948850991340736
+                    ],
+                    "joint_log_likelihood": -2967.4263736722896
+                },
+                "evaluation": {
+                    "AIC": 5938.852747344579,
+                    "log_likelihood": -2967.4263736722896,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 13944.466640860886,
+                        "version_31": 9573.349536867796,
+                        "version_32": 42742.12028518096,
+                        "version_33": 93195.16586326578,
+                        "version_34": 235026.16739732824
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 537369.7292364034,
+                            "PMSE1": 879156.8403722115,
+                            "PMSE2": 537369.7292364034
+                        },
+                        "overall": {
+                            "PMSE": 537369.7292364034,
+                            "PMSE1": 879156.8403722115,
+                            "PMSE2": 537369.7292364034
+                        }
+                    }
+                },
+                "error": null
+            },
+            "txvmax": {
+                "kind": "type2",
+                "model": "txvmax",
+                "description": "Truncated extreme-value maximum",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        2.0
+                    ],
+                    "log_likelihood": -3849.548782538084
+                },
+                "estimation": {
+                    "parameters": [
+                        0.01733102253032929,
+                        2.0
+                    ],
+                    "joint_log_likelihood": -3849.548782538084
+                },
+                "evaluation": {
+                    "AIC": 7703.097565076168,
+                    "log_likelihood": -3849.548782538084,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 49855.04401275316,
+                        "version_31": 63177.99976314434,
+                        "version_32": 37965.25842704997,
+                        "version_33": 91439.07933494603,
+                        "version_34": 50821.03676500903
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 56142.51790638261,
+                            "PMSE1": 209798.52521517198,
+                            "PMSE2": 56142.51790638261
+                        },
+                        "overall": {
+                            "PMSE": 56142.51790638261,
+                            "PMSE1": 209798.52521517198,
+                            "PMSE2": 56142.51790638261
+                        }
+                    }
+                },
+                "error": null
+            },
+            "txvmin": {
+                "kind": "type2",
+                "model": "txvmin",
+                "description": "Cox-Lewis / truncated extreme-value minimum",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.0001733102253032929,
+                        10.0
+                    ],
+                    "log_likelihood": -1.960790641662323e+49
+                },
+                "estimation": {
+                    "parameters": [
+                        2778.149456291945,
+                        523.5838276777821
+                    ],
+                    "joint_log_likelihood": -2439.348614877446
+                },
+                "evaluation": {
+                    "AIC": 4882.697229754892,
+                    "log_likelihood": -2439.348614877446,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 46894.230594153334,
+                        "version_31": 40023.29746736975,
+                        "version_32": 8333.126492519053,
+                        "version_33": 37043.8708096427,
+                        "version_34": 303057.6002997691
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 1359901.957869257,
+                            "PMSE1": 921395.8979149363,
+                            "PMSE2": 1359901.957869257
+                        },
+                        "overall": {
+                            "PMSE": 1359901.957869257,
+                            "PMSE1": 921395.8979149363,
+                            "PMSE2": 1359901.957869257
+                        }
+                    }
+                },
+                "error": null
+            },
+            "lnorm": {
+                "kind": "type2",
+                "model": "lnorm",
+                "description": "Log-normal",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.0001733102253032929,
+                        0.25
+                    ],
+                    "log_likelihood": -17454.322174832603
+                },
+                "estimation": {
+                    "parameters": [
+                        0.3092851400039889,
+                        0.05074729897965787
+                    ],
+                    "joint_log_likelihood": -8179.867891030761
+                },
+                "evaluation": {
+                    "AIC": 16363.735782061522,
+                    "log_likelihood": -8179.867891030761,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 13962.049508149785,
+                        "version_31": 38274.834566891324,
+                        "version_32": 48601.0899899235,
+                        "version_33": 97144.56467474955,
+                        "version_34": 75567.43522068771
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 72774.27250995788,
+                            "PMSE1": 258167.8680535512,
+                            "PMSE2": 72774.27250995788
+                        },
+                        "overall": {
+                            "PMSE": 72774.27250995788,
+                            "PMSE1": 258167.8680535512,
+                            "PMSE2": 72774.27250995788
+                        }
+                    }
+                },
+                "error": null
+            },
+            "llogist": {
+                "kind": "type2",
+                "model": "llogist",
+                "description": "Log-logistic",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        0.25
+                    ],
+                    "log_likelihood": -18118.684448169348
+                },
+                "estimation": {
+                    "parameters": [
+                        3.9380898604271097,
+                        0.18703377307159813
+                    ],
+                    "joint_log_likelihood": -17084.62014684203
+                },
+                "evaluation": {
+                    "AIC": 34173.24029368406,
+                    "log_likelihood": -17084.62014684203,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 110107.6338672554,
+                        "version_31": 186302.14851169108,
+                        "version_32": 187536.39767793645,
+                        "version_33": 371703.6597158028,
+                        "version_34": 318526.12823956355
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 248665.18190704167,
+                            "PMSE1": 237.6044292067053,
+                            "PMSE2": 248665.18190704167
+                        },
+                        "overall": {
+                            "PMSE": 248665.18190704167,
+                            "PMSE1": 237.6044292067053,
+                            "PMSE2": 248665.18190704167
+                        }
+                    }
+                },
+                "error": null
+            },
+            "lxvmax": {
+                "kind": "type2",
+                "model": "lxvmax",
+                "description": "Log-extreme-value maximum",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        0.25
+                    ],
+                    "log_likelihood": -18118.68443737489
+                },
+                "estimation": {
+                    "parameters": [
+                        1.017202096446268,
+                        0.2339427416354054
+                    ],
+                    "joint_log_likelihood": -17854.786558834716
+                },
+                "evaluation": {
+                    "AIC": 35713.57311766943,
+                    "log_likelihood": -17854.786558834716,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 104346.59636163083,
+                        "version_31": 178892.56188015646,
+                        "version_32": 180396.7088887545,
+                        "version_33": 361984.87508757814,
+                        "version_34": 309583.49276313506
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 241060.58309808734,
+                            "PMSE1": 615.4907013891337,
+                            "PMSE2": 241060.58309808734
+                        },
+                        "overall": {
+                            "PMSE": 241060.58309808734,
+                            "PMSE1": 615.4907013891337,
+                            "PMSE2": 241060.58309808734
+                        }
+                    }
+                },
+                "error": null
+            },
+            "lxvmin": {
+                "kind": "type2",
+                "model": "lxvmin",
+                "description": "Power-law / log-extreme-value minimum",
+                "optimization": {
+                    "success": true,
+                    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+                },
+                "initialization": {
+                    "parameters": [
+                        0.01733102253032929,
+                        1.0
+                    ],
+                    "log_likelihood": -3072.7978410927612
+                },
+                "estimation": {
+                    "parameters": [
+                        -3.0383620555703663,
+                        0.5478269164076108
+                    ],
+                    "joint_log_likelihood": -2373.2055916793756
+                },
+                "evaluation": {
+                    "AIC": 4750.411183358751,
+                    "log_likelihood": -2373.2055916793756,
+                    "n_parameters": 2,
+                    "MSE": {
+                        "version_30": 56105.08738520711,
+                        "version_31": 39505.55689006951,
+                        "version_32": 6173.1091482057745,
+                        "version_33": 48226.22718719305,
+                        "version_34": 311802.3965062989
+                    },
+                    "PMSE": {
+                        "version_35": {
+                            "parameter_source": null,
+                            "PMSE": 1066644.1712557613,
+                            "PMSE1": 994506.6264933775,
+                            "PMSE2": 1066644.1712557613
+                        },
+                        "overall": {
+                            "PMSE": 1066644.1712557613,
+                            "PMSE1": 994506.6264933775,
+                            "PMSE2": 1066644.1712557613
+                        }
+                    }
+                },
+                "error": null
+            }
+        }
+    }
+}
